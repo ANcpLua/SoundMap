@@ -1,0 +1,16 @@
+{
+  "source": "https://www.internationalphoneticassociation.org/IPAcharts/common_files/pdfs/pdfs_IPA_charts_E/IPA_Kiel.pdf",
+  "revision": "2026 issue, revised 2015/2005",
+  "method": "Independent transcription of the visually inspected official chart; not generated from production packs. Entries count symbols, notation alternatives and two tie placements; sample combinations are accounted for separately.",
+  "reviewStatus": "Coding-agent visual comparison; no expert linguistic review.",
+  "categories": {
+    "pulmonic consonant": "p b t d ʈ ɖ c ɟ k ɡ q ɢ ʔ m ɱ n ɳ ɲ ŋ ɴ ʙ r ʀ ⱱ ɾ ɽ ɸ β f v θ ð s z ʃ ʒ ʂ ʐ ç ʝ x ɣ χ ʁ ħ ʕ h ɦ ɬ ɮ ʋ ɹ ɻ j ɰ l ɭ ʎ ʟ",
+    "non-pulmonic consonant": "ʘ ǀ ǃ ǂ ǁ ɓ ɗ ʄ ɠ ʛ ʼ",
+    "vowel": "i y ɨ ʉ ɯ u ɪ ʏ ʊ e ø ɘ ɵ ɤ o ə ɛ œ ɜ ɞ ʌ ɔ æ ɐ a ɶ ɑ ɒ",
+    "other symbol": "ʍ w ɥ ʜ ʢ ʡ ɕ ʑ ɺ ɧ",
+    "diacritic": "̥ ̊ ̬ ʰ ̹ ̜ ̟ ̠ ̈ ̽ ̩ ̯ ˞ ̤ ̰ ̼ ʷ ʲ ˠ ˤ ̴ ̝ ̞ ̘ ̙ ̪ ̺ ̻ ̃ ⁿ ˡ ̚",
+    "suprasegmental": "͡ ͜ ˈ ˌ ː ˑ ̆ | ‖ . ‿",
+    "tone": "̋ ́ ̄ ̀ ̏ ˥ ˦ ˧ ˨ ˩ ̌ ̂ ᷄ ᷅ ᷈ ˩˥ ˥˩ ˦˥ ˩˨ ˧˦˧ ꜜ ꜛ ↗ ↘"
+  },
+  "chartExamples": ["pʼ", "tʼ", "kʼ", "sʼ", "t͜s", "k͡p", "n̥", "d̥", "s̬", "t̬", "tʰ", "dʰ", "ɔ̹", "ɔ̜", "u̟", "e̠", "ë", "e̽", "n̩", "e̯", "ə˞", "a˞", "b̤", "a̤", "b̰", "a̰", "t̼", "d̼", "tʷ", "dʷ", "tʲ", "dʲ", "tˠ", "dˠ", "tˤ", "dˤ", "l̴", "e̝", "ɹ̝", "e̞", "β̞", "e̘", "e̙", "t̪", "d̪", "t̺", "d̺", "t̻", "d̻", "ẽ", "dⁿ", "dˡ", "d̚", "eː", "eˑ", "ĕ", "ɹi.ækt", "ŋ̊"]
+}

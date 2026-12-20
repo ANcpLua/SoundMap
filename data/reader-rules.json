@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.2",
+  "sourceUrl": "https://www.internationalphoneticassociation.org/IPAcharts/common_files/pdfs/pdfs_IPA_charts_E/IPA_Kiel.pdf",
+  "sourceRevision": "2026 issue; IPA chart revised to 2015/2005",
+  "license": "MIT",
+  "entries": [
+    {
+      "id": "composition",
+      "grouping": "Whitespace and supplied IPA boundaries are retained. Inside a word, cue tokens are grouped around each vowel or syllabic nucleus and the groups are joined with hyphens: a single consonant between two nuclei starts the next group, a longer cluster splits after its first consonant, and affricate pairs (ts, tʃ, dʒ, tɕ, dʑ) stay together. The group carrying primary stress is written in upper case when the word has more than one nucleus. Palatalization (ʲ) before a vowel is read as y (English) or j (German); elsewhere the ʲ mark stays. Groups are reading aids, not inferred syllables; the sound list keeps every mark, including secondary stress.",
+      "enLabel": "Approximate reading guide",
+      "deLabel": "Ungefähre Lesehilfe"
+    }
+  ],
+  "contentHash": "4b650f89e1f278210aad7c25eff8254f778daacc7a5d2fdd6a758287fc65b122"
+}

@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "provenance": "Independently selected orthographic corpus, separate from product data. Engine estimates are not golden phonetic truth. Russian inventory follows PRD revision 2; expected sound properties below are authored from conventional IPA descriptions and language orthography, not captured engine strings. Turkish expectations follow the 29-letter official alphabet and conventional descriptions of Turkish vowels; the engine lowers some vowels (ü -> ø, e -> æ), which is reported as a discrepancy where it contradicts an expectation. Serbian Latin expectations follow the 30-letter Serbian Latin alphabet (digraphs lj, nj, dž as single letters) and conventional descriptions of its affricates and syllabic r; the engine does not render pitch accent or the syllabic mark, which is reported as a discrepancy where an expectation depends on it.",
+  "sources": [
+    "https://github.com/espeak-ng/espeak-ng/blob/1.52.0/docs/languages.md",
+    "https://www.internationalphoneticassociation.org/content/ipa-chart",
+    "https://www.unicode.org/charts/PDF/U0100.pdf",
+    "https://www.unicode.org/charts/PDF/U0400.pdf"
+  ],
+  "reviewStatus": "No native-speaker listening or external linguistic review has occurred.",
+  "profiles": {
+    "ru": [
+      "арбуз",
+      "берег",
+      "вода",
+      "город",
+      "дом",
+      "ель",
+      "ёж",
+      "жук",
+      "зима",
+      "игра",
+      "йод",
+      "кот",
+      "лес",
+      "мост",
+      "нос",
+      "окно",
+      "парк",
+      "река",
+      "сок",
+      "тихо",
+      "утро",
+      "флаг",
+      "хлеб",
+      "цапля",
+      "чай",
+      "школа",
+      "щука",
+      "подъезд",
+      "сыр",
+      "конь",
+      "эхо",
+      "юг",
+      "якорь",
+      "снегопад",
+      "веретено",
+      "путешествие",
+      "светлячок",
+      "тропинка",
+      "мастерская",
+      "соловей",
+      "крыльцо",
+      "объявление",
+      "тетрадь",
+      "мельница",
+      "парусник",
+      "рассвет",
+      "кузнечик",
+      "клюква",
+      "переулок",
+      "щавель",
+      "тюльпан",
+      "февраль",
+      "рукопись",
+      "площадь"
+    ],
+    "en-US": [
+      "thistle",
+      "quartz",
+      "meadow",
+      "willow",
+      "whisper",
+      "lantern",
+      "badger",
+      "squirrel",
+      "cobalt",
+      "zephyr"
+    ],
+    "de-DE": [
+      "Frühstück",
+      "Zwetschge",
+      "Mädchen",
+      "Brücke",
+      "Straße",
+      "Käfer",
+      "Schlüssel",
+      "Wolke",
+      "Freund",
+      "Bücher"
+    ],
+    "ar": [
+      "كِتَابٌ",
+      "مَدْرَسَةٌ",
+      "قَلَمٌ",
+      "بَيْتٌ",
+      "شَمْسٌ",
+      "قَمَرٌ",
+      "سَمَكٌ",
+      "وَرْدٌ",
+      "جَمَلٌ",
+      "نُورٌ"
+    ],
+    "zh-CN": [
+      "你好",
+      "中国",
+      "北京",
+      "上海",
+      "朋友",
+      "学校",
+      "老师",
+      "学生",
+      "天气",
+      "图书馆"
+    ],
+    "tr": [
+      "çiçek",
+      "ağaç",
+      "güneş",
+      "yıldız",
+      "kâğıt",
+      "öğretmen",
+      "teşekkür",
+      "İstanbul",
+      "ılık",
+      "dünya"
+    ],
+    "sr-Latn": [
+      "ljubav",
+      "knjiga",
+      "džep",
+      "đak",
+      "vrt",
+      "ćevap",
+      "čokolada",
+      "škola",
+      "žaba",
+      "Srbija"
+    ]
+  },
+  "referenceProperties": [
+    {
+      "profile": "ru",
+      "text": "конь",
+      "mustContain": [
+        "ʲ"
+      ],
+      "basis": "Final soft sign in this context signals a palatalized consonant; independent orthographic expectation."
+    },
+    {
+      "profile": "ru",
+      "text": "сыр",
+      "mustContain": [
+        "ɨ"
+      ],
+      "basis": "Russian ы has a central/back unrounded high vowel; engine may use ɨ."
+    },
+    {
+      "profile": "de-DE",
+      "text": "Frühstück",
+      "mustContain": [
+        "y",
+        "ː"
+      ],
+      "basis": "German stressed ü in Früh is a long rounded front vowel."
+    },
+    {
+      "profile": "en-US",
+      "text": "thistle",
+      "mustContain": [
+        "θ"
+      ],
+      "basis": "Initial voiceless dental fricative."
+    },
+    {
+      "profile": "ar",
+      "text": "كِتَابٌ",
+      "mustContain": [
+        "ː"
+      ],
+      "basis": "Marked kitaab includes a long vowel."
+    },
+    {
+      "profile": "tr",
+      "text": "ılık",
+      "mustContain": [
+        "ɯ"
+      ],
+      "basis": "Turkish dotless ı is the close back unrounded vowel; independent orthographic expectation."
+    },
+    {
+      "profile": "tr",
+      "text": "çiçek",
+      "mustContain": [
+        "tʃ"
+      ],
+      "basis": "Turkish ç is the voiceless postalveolar affricate."
+    },
+    {
+      "profile": "tr",
+      "text": "kâğıt",
+      "mustContain": [
+        "ː"
+      ],
+      "basis": "Yumuşak ge after a vowel lengthens it; kâğıt has a long first vowel."
+    },
+    {
+      "profile": "tr",
+      "text": "teşekkür",
+      "mustContain": [
+        "y"
+      ],
+      "basis": "Turkish ü is the close front rounded vowel; the engine may lower unstressed ü to ø."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "ljubav",
+      "mustContain": [
+        "ʎ"
+      ],
+      "basis": "Serbian lj is one letter (digraph) for the palatal lateral approximant; conventional description of the Serbian Latin alphabet."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "knjiga",
+      "mustContain": [
+        "ɲ"
+      ],
+      "basis": "Serbian nj is one letter (digraph) for the palatal nasal."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "džep",
+      "mustContain": [
+        "dʒ"
+      ],
+      "basis": "Serbian dž is one letter (digraph) for the voiced postalveolar affricate."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "đak",
+      "mustContain": [
+        "dʑ"
+      ],
+      "basis": "Serbian đ (d with stroke) is the voiced alveolo-palatal affricate, distinct from dž."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "ćevap",
+      "mustContain": [
+        "tɕ"
+      ],
+      "basis": "Serbian ć (c with acute) is the voiceless alveolo-palatal affricate, distinct from č."
+    },
+    {
+      "profile": "sr-Latn",
+      "text": "vrt",
+      "mustContain": [
+        "r̩"
+      ],
+      "basis": "Syllabic r is the nucleus of vrt; conventional transcription marks it with the syllabic diacritic. The engine is expected to omit the mark (reported as a discrepancy)."
+    }
+  ]
+}

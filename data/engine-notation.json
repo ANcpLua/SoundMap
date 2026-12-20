@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.2",
+  "sourceUrl": "https://github.com/espeak-ng/espeak-ng/tree/1.52.0/phsource",
+  "sourceRevision": "2026 issue; IPA chart revised to 2015/2005",
+  "license": "MIT",
+  "entries": [
+    {
+      "id": "cmn-ɜ",
+      "profile": "zh-CN",
+      "symbol": "ɜ",
+      "kind": "tone",
+      "description": "Ambiguous eSpeak Mandarin tone marker (from a tone code beginning with 3); not the IPA vowel here. Exact contour is not recoverable from this raw marker.",
+      "descriptionDe": "Mehrdeutiges eSpeak-Mandarin-Tonzeichen (Toncode beginnt mit 3); hier kein IPA-Vokal. Die genaue Kontur ist nicht rekonstruierbar."
+    },
+    {
+      "id": "cmn-2",
+      "profile": "zh-CN",
+      "symbol": "2",
+      "kind": "tone",
+      "description": "Ambiguous eSpeak Mandarin tone code beginning with 2; preserve the marker, do not infer a unique contour.",
+      "descriptionDe": "Mehrdeutiger Mandarin-Toncode mit Anfang 2; keine eindeutige Kontur ableiten."
+    },
+    {
+      "id": "cmn-5",
+      "profile": "zh-CN",
+      "symbol": "5",
+      "kind": "tone",
+      "description": "Ambiguous eSpeak Mandarin tone code beginning with 5; preserve the marker, do not infer a unique contour.",
+      "descriptionDe": "Mehrdeutiger Mandarin-Toncode mit Anfang 5; keine eindeutige Kontur ableiten."
+    },
+    {
+      "id": "cmn-s.",
+      "profile": "zh-CN",
+      "symbol": "s.",
+      "kind": "base",
+      "description": "eSpeak cmn retroflex sibilant notation; period is part of the phoneme, not a syllable boundary.",
+      "descriptionDe": "eSpeak-cmn-Notation für einen retroflexen Zischlaut; der Punkt ist keine Silbengrenze."
+    },
+    {
+      "id": "cmn-th",
+      "profile": "zh-CN",
+      "symbol": "th",
+      "kind": "base",
+      "description": "eSpeak cmn aspirated t notation.",
+      "descriptionDe": "eSpeak-cmn-Notation für behauchtes t."
+    },
+    {
+      "id": "cmn-kh",
+      "profile": "zh-CN",
+      "symbol": "kh",
+      "kind": "base",
+      "description": "eSpeak cmn aspirated k notation.",
+      "descriptionDe": "eSpeak-cmn-Notation für behauchtes k."
+    },
+    {
+      "id": "cmn-ph",
+      "profile": "zh-CN",
+      "symbol": "ph",
+      "kind": "base",
+      "description": "eSpeak cmn aspirated p notation.",
+      "descriptionDe": "eSpeak-cmn-Notation für behauchtes p."
+    },
+    {
+      "id": "ru-y",
+      "profile": "ru",
+      "symbol": "y",
+      "kind": "base",
+      "description": "Russian engine token y uses its vwl_ru/i# vowel definition without an explicit IPA override. Do not treat it as the ordinary IPA rounded front vowel; consult a pronunciation reference.",
+      "descriptionDe": "Russisches Engine-Zeichen y verwendet vwl_ru/i# ohne explizite IPA-Angabe. Nicht als gewöhnlichen gerundeten IPA-Vordervokal behandeln; Aussprachequelle prüfen."
+    },
+    {
+      "id": "ru-ɭ",
+      "profile": "ru",
+      "symbol": "ɭ",
+      "kind": "base",
+      "description": "Russian engine token for hard (non-palatalized) л. eSpeak writes it as a retroflex lateral; it is the velarized l of Russian. Read as an ordinary l.",
+      "descriptionDe": "Russisches Engine-Zeichen für hartes (nicht palatalisiertes) л. eSpeak schreibt es als retroflexes l; gemeint ist das velarisierte l. Wie ein gewöhnliches l lesen.",
+      "cueEn": "l",
+      "cueDe": "l"
+    }
+  ],
+  "contentHash": "8082671ec2358cf51731791e96546b0e86e028f3e91e5ea16df174c2d2ea7a7e"
+}

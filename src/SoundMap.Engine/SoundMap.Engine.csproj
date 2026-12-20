@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../SoundMap.Core/SoundMap.Core.csproj" /></ItemGroup></Project>

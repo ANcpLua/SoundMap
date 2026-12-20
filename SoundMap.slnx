@@ -1,0 +1,1 @@
+<Solution><Folder Name="/src/"><Project Path="src/SoundMap.Core/SoundMap.Core.csproj" /><Project Path="src/SoundMap.Engine/SoundMap.Engine.csproj" /><Project Path="src/SoundMap.App/SoundMap.App.csproj" /></Folder><Folder Name="/tests/"><Project Path="tests/SoundMap.Tests/SoundMap.Tests.csproj" /></Folder></Solution>

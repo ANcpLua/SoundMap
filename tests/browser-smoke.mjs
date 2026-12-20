@@ -1,0 +1,5 @@
+import {chromium,webkit} from '../src/SoundMap.Web/node_modules/playwright/index.mjs';
+import fs from 'node:fs';
+for(const [name,type] of [['chromium',chromium],['webkit',webkit]]){
+ const browser=await type.launch();const page=await browser.newPage({viewport:{width:1280,height:950}});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:5274');await page.getByLabel('Word or short text').fill('снегопад');await page.getByRole('button',{name:'Analyze →'}).click();await page.getByRole('region',{name:'Pronunciation result'}).waitFor();await page.screenshot({path:`tests/evidence/${name}-desktop.png`,fullPage:true});await page.getByRole('button',{name:'▶ Play',exact:true}).click();await page.waitForTimeout(500);console.log(name,'play',await page.getByRole('button',{name:'■ Stop',exact:true}).isEnabled());await page.setViewportSize({width:390,height:844});await page.screenshot({path:`tests/evidence/${name}-mobile.png`,fullPage:true});console.log(name,await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth})),errors);await browser.close();
+}

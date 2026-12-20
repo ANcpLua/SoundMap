@@ -1,0 +1,30 @@
+{
+  "retrievedAt": "2026-09-10",
+  "files": [
+    {
+      "path": "src/SoundMap.Web/public/fonts/NotoSans-Regular.ttf",
+      "source": "https://raw.githubusercontent.com/notofonts/noto-fonts/main/hinted/ttf/NotoSans/NotoSans-Regular.ttf",
+      "sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5"
+    },
+    {
+      "path": "src/SoundMap.Web/public/fonts/NotoSansArabic-Regular.ttf",
+      "source": "https://raw.githubusercontent.com/notofonts/noto-fonts/main/hinted/ttf/NotoSansArabic/NotoSansArabic-Regular.ttf",
+      "sha256": "ceea25b464a656dc3b26849bab9356740401af62aedf1bfa8b7f0d9b75925b1b"
+    },
+    {
+      "path": "src/SoundMap.Web/public/fonts/NotoSansSC.ttf",
+      "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/Variable/TTF/Subset/NotoSansSC-VF.ttf",
+      "sha256": "d68bafcb48a2707749396aa12bbbd833cb70401f3a9a689fd2902c7e0d295964"
+    },
+    {
+      "path": "data/sources/IPA_Kiel.pdf",
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/common_files/pdfs/pdfs_IPA_charts_E/IPA_Kiel.pdf",
+      "sha256": "c8203013c676b243959072234526d60b874851d0509a00fd7528f4e56c706787"
+    },
+    {
+      "path": "data/sources/ph_russian.txt",
+      "source": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/1.52.0/phsource/ph_russian",
+      "sha256": "97b6ddfa668b7db38b786bfbbb626ced061e65423e415fc9fdadc57d5175bf1d"
+    }
+  ]
+}

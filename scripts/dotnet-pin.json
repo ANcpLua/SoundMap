@@ -1,0 +1,7 @@
+{
+  "version": "11.0.100-rc.1.26425.128",
+  "name": "dotnet-sdk-osx-arm64.tar.gz",
+  "rid": "osx-arm64",
+  "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100-rc.1.26425.128/dotnet-sdk-11.0.100-rc.1.26425.128-osx-arm64.tar.gz",
+  "hash": "969b6f38a0ebe853dd632dc9ef07dd0690cc96bfe51d6379d09d7a405f471602ab5e5e09c505f937836fa9ee9717a0807a8c828599c87865528fd952c8c6958b"
+}

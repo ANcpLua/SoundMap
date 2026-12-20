@@ -1,0 +1,4078 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.2",
+  "sourceUrl": "https://www.unicode.org/charts/",
+  "sourceRevision": "2026 issue; IPA chart revised to 2015/2005",
+  "license": "MIT",
+  "entries": [
+    {
+      "id": "ru",
+      "entries": [
+        {
+          "id": "ru-0430",
+          "letter": "а",
+          "caseForms": [
+            "а",
+            "А"
+          ],
+          "letterName": "а",
+          "soundRoles": [
+            "a",
+            "ɐ",
+            "ə"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u0250",
+            "u0259"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "арбуз",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0431",
+          "letter": "б",
+          "caseForms": [
+            "б",
+            "Б"
+          ],
+          "letterName": "бэ",
+          "soundRoles": [
+            "b",
+            "p"
+          ],
+          "linkedIpa": [
+            "u0062",
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "берег",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0432",
+          "letter": "в",
+          "caseForms": [
+            "в",
+            "В"
+          ],
+          "letterName": "вэ",
+          "soundRoles": [
+            "v",
+            "f"
+          ],
+          "linkedIpa": [
+            "u0076",
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "вода",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0433",
+          "letter": "г",
+          "caseForms": [
+            "г",
+            "Г"
+          ],
+          "letterName": "гэ",
+          "soundRoles": [
+            "ɡ",
+            "k"
+          ],
+          "linkedIpa": [
+            "u0261",
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "город",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0434",
+          "letter": "д",
+          "caseForms": [
+            "д",
+            "Д"
+          ],
+          "letterName": "дэ",
+          "soundRoles": [
+            "d",
+            "t"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "дом",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0435",
+          "letter": "е",
+          "caseForms": [
+            "е",
+            "Е"
+          ],
+          "letterName": "е",
+          "soundRoles": [
+            "j",
+            "e",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u0065",
+            "u026a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ель",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0451",
+          "letter": "ё",
+          "caseForms": [
+            "ё",
+            "Ё"
+          ],
+          "letterName": "ё",
+          "soundRoles": [
+            "j",
+            "ɵ",
+            "o"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u0275",
+            "u006f"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ёж",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0436",
+          "letter": "ж",
+          "caseForms": [
+            "ж",
+            "Ж"
+          ],
+          "letterName": "жэ",
+          "soundRoles": [
+            "ʐ"
+          ],
+          "linkedIpa": [
+            "u0290"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "жук",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0437",
+          "letter": "з",
+          "caseForms": [
+            "з",
+            "З"
+          ],
+          "letterName": "зэ",
+          "soundRoles": [
+            "z",
+            "s"
+          ],
+          "linkedIpa": [
+            "u007a",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "зима",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0438",
+          "letter": "и",
+          "caseForms": [
+            "и",
+            "И"
+          ],
+          "letterName": "и",
+          "soundRoles": [
+            "i",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u0069",
+            "u026a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "игра",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0439",
+          "letter": "й",
+          "caseForms": [
+            "й",
+            "Й"
+          ],
+          "letterName": "и краткое",
+          "soundRoles": [
+            "j"
+          ],
+          "linkedIpa": [
+            "u006a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "йод",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043a",
+          "letter": "к",
+          "caseForms": [
+            "к",
+            "К"
+          ],
+          "letterName": "ка",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "кот",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043b",
+          "letter": "л",
+          "caseForms": [
+            "л",
+            "Л"
+          ],
+          "letterName": "эл",
+          "soundRoles": [
+            "l"
+          ],
+          "linkedIpa": [
+            "u006c"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "лес",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043c",
+          "letter": "м",
+          "caseForms": [
+            "м",
+            "М"
+          ],
+          "letterName": "эм",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "мост",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043d",
+          "letter": "н",
+          "caseForms": [
+            "н",
+            "Н"
+          ],
+          "letterName": "эн",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "нос",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043e",
+          "letter": "о",
+          "caseForms": [
+            "о",
+            "О"
+          ],
+          "letterName": "о",
+          "soundRoles": [
+            "o",
+            "ɐ",
+            "ə"
+          ],
+          "linkedIpa": [
+            "u006f",
+            "u0250",
+            "u0259"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "окно",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-043f",
+          "letter": "п",
+          "caseForms": [
+            "п",
+            "П"
+          ],
+          "letterName": "пэ",
+          "soundRoles": [
+            "p"
+          ],
+          "linkedIpa": [
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "парк",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0440",
+          "letter": "р",
+          "caseForms": [
+            "р",
+            "Р"
+          ],
+          "letterName": "эр",
+          "soundRoles": [
+            "r"
+          ],
+          "linkedIpa": [
+            "u0072"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "река",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0441",
+          "letter": "с",
+          "caseForms": [
+            "с",
+            "С"
+          ],
+          "letterName": "эс",
+          "soundRoles": [
+            "s"
+          ],
+          "linkedIpa": [
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "сок",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0442",
+          "letter": "т",
+          "caseForms": [
+            "т",
+            "Т"
+          ],
+          "letterName": "тэ",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "тихо",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0443",
+          "letter": "у",
+          "caseForms": [
+            "у",
+            "У"
+          ],
+          "letterName": "у",
+          "soundRoles": [
+            "u"
+          ],
+          "linkedIpa": [
+            "u0075"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "утро",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0444",
+          "letter": "ф",
+          "caseForms": [
+            "ф",
+            "Ф"
+          ],
+          "letterName": "эф",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "флаг",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0445",
+          "letter": "х",
+          "caseForms": [
+            "х",
+            "Х"
+          ],
+          "letterName": "ха",
+          "soundRoles": [
+            "x"
+          ],
+          "linkedIpa": [
+            "u0078"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "хлеб",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0446",
+          "letter": "ц",
+          "caseForms": [
+            "ц",
+            "Ц"
+          ],
+          "letterName": "цэ",
+          "soundRoles": [
+            "t",
+            "s"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "цапля",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0447",
+          "letter": "ч",
+          "caseForms": [
+            "ч",
+            "Ч"
+          ],
+          "letterName": "че",
+          "soundRoles": [
+            "t",
+            "ɕ"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0255"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "чай",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0448",
+          "letter": "ш",
+          "caseForms": [
+            "ш",
+            "Ш"
+          ],
+          "letterName": "ша",
+          "soundRoles": [
+            "ʂ"
+          ],
+          "linkedIpa": [
+            "u0282"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "школа",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-0449",
+          "letter": "щ",
+          "caseForms": [
+            "щ",
+            "Щ"
+          ],
+          "letterName": "ща",
+          "soundRoles": [
+            "ɕ"
+          ],
+          "linkedIpa": [
+            "u0255"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "щука",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044a",
+          "letter": "ъ",
+          "caseForms": [
+            "ъ",
+            "Ъ"
+          ],
+          "letterName": "твёрдый знак",
+          "soundRoles": [],
+          "linkedIpa": [],
+          "contextualNotes": "Contextual sign; no independent sound. The soft sign indicates palatalization or a grammatical spelling; the hard sign separates a consonant from an iotated vowel.",
+          "exampleWord": "подъезд",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044b",
+          "letter": "ы",
+          "caseForms": [
+            "ы",
+            "Ы"
+          ],
+          "letterName": "ы",
+          "soundRoles": [
+            "ɨ"
+          ],
+          "linkedIpa": [
+            "u0268"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "сыр",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044c",
+          "letter": "ь",
+          "caseForms": [
+            "ь",
+            "Ь"
+          ],
+          "letterName": "мягкий знак",
+          "soundRoles": [],
+          "linkedIpa": [],
+          "contextualNotes": "Contextual sign; no independent sound. The soft sign indicates palatalization or a grammatical spelling; the hard sign separates a consonant from an iotated vowel.",
+          "exampleWord": "конь",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044d",
+          "letter": "э",
+          "caseForms": [
+            "э",
+            "Э"
+          ],
+          "letterName": "э",
+          "soundRoles": [
+            "ɛ"
+          ],
+          "linkedIpa": [
+            "u025b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "эхо",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044e",
+          "letter": "ю",
+          "caseForms": [
+            "ю",
+            "Ю"
+          ],
+          "letterName": "ю",
+          "soundRoles": [
+            "j",
+            "u"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u0075"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "юг",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ru-044f",
+          "letter": "я",
+          "caseForms": [
+            "я",
+            "Я"
+          ],
+          "letterName": "я",
+          "soundRoles": [
+            "j",
+            "a",
+            "ɐ"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u0061",
+            "u0250"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "якорь",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        }
+      ]
+    },
+    {
+      "id": "en-US",
+      "entries": [
+        {
+          "id": "en-US-0061",
+          "letter": "a",
+          "caseForms": [
+            "a",
+            "A"
+          ],
+          "letterName": "ay",
+          "soundRoles": [
+            "æ",
+            "e",
+            "ɪ",
+            "ɑ"
+          ],
+          "linkedIpa": [
+            "u00e6",
+            "u0065",
+            "u026a",
+            "u0251"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "apple",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0062",
+          "letter": "b",
+          "caseForms": [
+            "b",
+            "B"
+          ],
+          "letterName": "bee",
+          "soundRoles": [
+            "b"
+          ],
+          "linkedIpa": [
+            "u0062"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "boat",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0063",
+          "letter": "c",
+          "caseForms": [
+            "c",
+            "C"
+          ],
+          "letterName": "see",
+          "soundRoles": [
+            "k",
+            "s"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "city",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0064",
+          "letter": "d",
+          "caseForms": [
+            "d",
+            "D"
+          ],
+          "letterName": "dee",
+          "soundRoles": [
+            "d"
+          ],
+          "linkedIpa": [
+            "u0064"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "door",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0065",
+          "letter": "e",
+          "caseForms": [
+            "e",
+            "E"
+          ],
+          "letterName": "ee",
+          "soundRoles": [
+            "ɛ",
+            "i",
+            "ə"
+          ],
+          "linkedIpa": [
+            "u025b",
+            "u0069",
+            "u0259"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "evening",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0066",
+          "letter": "f",
+          "caseForms": [
+            "f",
+            "F"
+          ],
+          "letterName": "ef",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "fox",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0067",
+          "letter": "g",
+          "caseForms": [
+            "g",
+            "G"
+          ],
+          "letterName": "gee",
+          "soundRoles": [
+            "ɡ",
+            "d",
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0261",
+            "u0064",
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "garden",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0068",
+          "letter": "h",
+          "caseForms": [
+            "h",
+            "H"
+          ],
+          "letterName": "aitch",
+          "soundRoles": [
+            "h"
+          ],
+          "linkedIpa": [
+            "u0068"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "house",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0069",
+          "letter": "i",
+          "caseForms": [
+            "i",
+            "I"
+          ],
+          "letterName": "eye",
+          "soundRoles": [
+            "ɪ",
+            "a"
+          ],
+          "linkedIpa": [
+            "u026a",
+            "u0061"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ink",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006a",
+          "letter": "j",
+          "caseForms": [
+            "j",
+            "J"
+          ],
+          "letterName": "jay",
+          "soundRoles": [
+            "d",
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "jacket",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006b",
+          "letter": "k",
+          "caseForms": [
+            "k",
+            "K"
+          ],
+          "letterName": "kay",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "kite",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006c",
+          "letter": "l",
+          "caseForms": [
+            "l",
+            "L"
+          ],
+          "letterName": "el",
+          "soundRoles": [
+            "l"
+          ],
+          "linkedIpa": [
+            "u006c"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "leaf",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006d",
+          "letter": "m",
+          "caseForms": [
+            "m",
+            "M"
+          ],
+          "letterName": "em",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "moon",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006e",
+          "letter": "n",
+          "caseForms": [
+            "n",
+            "N"
+          ],
+          "letterName": "en",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "night",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-006f",
+          "letter": "o",
+          "caseForms": [
+            "o",
+            "O"
+          ],
+          "letterName": "oh",
+          "soundRoles": [
+            "ɒ",
+            "o",
+            "ʊ"
+          ],
+          "linkedIpa": [
+            "u0252",
+            "u006f",
+            "u028a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ocean",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0070",
+          "letter": "p",
+          "caseForms": [
+            "p",
+            "P"
+          ],
+          "letterName": "pee",
+          "soundRoles": [
+            "p"
+          ],
+          "linkedIpa": [
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "paper",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0071",
+          "letter": "q",
+          "caseForms": [
+            "q",
+            "Q"
+          ],
+          "letterName": "cue",
+          "soundRoles": [
+            "k",
+            "w"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0077"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "queen",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0072",
+          "letter": "r",
+          "caseForms": [
+            "r",
+            "R"
+          ],
+          "letterName": "ar",
+          "soundRoles": [
+            "ɹ"
+          ],
+          "linkedIpa": [
+            "u0279"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "river",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0073",
+          "letter": "s",
+          "caseForms": [
+            "s",
+            "S"
+          ],
+          "letterName": "ess",
+          "soundRoles": [
+            "s",
+            "z"
+          ],
+          "linkedIpa": [
+            "u0073",
+            "u007a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "sun",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0074",
+          "letter": "t",
+          "caseForms": [
+            "t",
+            "T"
+          ],
+          "letterName": "tee",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "table",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0075",
+          "letter": "u",
+          "caseForms": [
+            "u",
+            "U"
+          ],
+          "letterName": "you",
+          "soundRoles": [
+            "ʌ",
+            "u"
+          ],
+          "linkedIpa": [
+            "u028c",
+            "u0075"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "umbrella",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0076",
+          "letter": "v",
+          "caseForms": [
+            "v",
+            "V"
+          ],
+          "letterName": "vee",
+          "soundRoles": [
+            "v"
+          ],
+          "linkedIpa": [
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "valley",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0077",
+          "letter": "w",
+          "caseForms": [
+            "w",
+            "W"
+          ],
+          "letterName": "double you",
+          "soundRoles": [
+            "w"
+          ],
+          "linkedIpa": [
+            "u0077"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "water",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0078",
+          "letter": "x",
+          "caseForms": [
+            "x",
+            "X"
+          ],
+          "letterName": "ex",
+          "soundRoles": [
+            "k",
+            "s"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "box",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-0079",
+          "letter": "y",
+          "caseForms": [
+            "y",
+            "Y"
+          ],
+          "letterName": "why",
+          "soundRoles": [
+            "j",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u026a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "yellow",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "en-US-007a",
+          "letter": "z",
+          "caseForms": [
+            "z",
+            "Z"
+          ],
+          "letterName": "zee",
+          "soundRoles": [
+            "z"
+          ],
+          "linkedIpa": [
+            "u007a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "zebra",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        }
+      ]
+    },
+    {
+      "id": "de-DE",
+      "entries": [
+        {
+          "id": "de-DE-0061",
+          "letter": "a",
+          "caseForms": [
+            "a",
+            "A"
+          ],
+          "letterName": "a",
+          "soundRoles": [
+            "a"
+          ],
+          "linkedIpa": [
+            "u0061"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Abend",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0062",
+          "letter": "b",
+          "caseForms": [
+            "b",
+            "B"
+          ],
+          "letterName": "be",
+          "soundRoles": [
+            "b",
+            "p"
+          ],
+          "linkedIpa": [
+            "u0062",
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Baum",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0063",
+          "letter": "c",
+          "caseForms": [
+            "c",
+            "C"
+          ],
+          "letterName": "ze",
+          "soundRoles": [
+            "k",
+            "t",
+            "s"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0074",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Chor",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0064",
+          "letter": "d",
+          "caseForms": [
+            "d",
+            "D"
+          ],
+          "letterName": "de",
+          "soundRoles": [
+            "d",
+            "t"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Dach",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0065",
+          "letter": "e",
+          "caseForms": [
+            "e",
+            "E"
+          ],
+          "letterName": "e",
+          "soundRoles": [
+            "e",
+            "ɛ",
+            "ə"
+          ],
+          "linkedIpa": [
+            "u0065",
+            "u025b",
+            "u0259"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Esel",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0066",
+          "letter": "f",
+          "caseForms": [
+            "f",
+            "F"
+          ],
+          "letterName": "ef",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Fisch",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0067",
+          "letter": "g",
+          "caseForms": [
+            "g",
+            "G"
+          ],
+          "letterName": "ge",
+          "soundRoles": [
+            "ɡ",
+            "k"
+          ],
+          "linkedIpa": [
+            "u0261",
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Garten",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0068",
+          "letter": "h",
+          "caseForms": [
+            "h",
+            "H"
+          ],
+          "letterName": "ha",
+          "soundRoles": [
+            "h"
+          ],
+          "linkedIpa": [
+            "u0068"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Haus",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0069",
+          "letter": "i",
+          "caseForms": [
+            "i",
+            "I"
+          ],
+          "letterName": "i",
+          "soundRoles": [
+            "i",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u0069",
+            "u026a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Insel",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006a",
+          "letter": "j",
+          "caseForms": [
+            "j",
+            "J"
+          ],
+          "letterName": "jot",
+          "soundRoles": [
+            "j"
+          ],
+          "linkedIpa": [
+            "u006a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Jahr",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006b",
+          "letter": "k",
+          "caseForms": [
+            "k",
+            "K"
+          ],
+          "letterName": "ka",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Kind",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006c",
+          "letter": "l",
+          "caseForms": [
+            "l",
+            "L"
+          ],
+          "letterName": "el",
+          "soundRoles": [
+            "l"
+          ],
+          "linkedIpa": [
+            "u006c"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Licht",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006d",
+          "letter": "m",
+          "caseForms": [
+            "m",
+            "M"
+          ],
+          "letterName": "em",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Mond",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006e",
+          "letter": "n",
+          "caseForms": [
+            "n",
+            "N"
+          ],
+          "letterName": "en",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Nacht",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-006f",
+          "letter": "o",
+          "caseForms": [
+            "o",
+            "O"
+          ],
+          "letterName": "o",
+          "soundRoles": [
+            "o",
+            "ɔ"
+          ],
+          "linkedIpa": [
+            "u006f",
+            "u0254"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Ohr",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0070",
+          "letter": "p",
+          "caseForms": [
+            "p",
+            "P"
+          ],
+          "letterName": "pe",
+          "soundRoles": [
+            "p"
+          ],
+          "linkedIpa": [
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Park",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0071",
+          "letter": "q",
+          "caseForms": [
+            "q",
+            "Q"
+          ],
+          "letterName": "ku",
+          "soundRoles": [
+            "k",
+            "v"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Quelle",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0072",
+          "letter": "r",
+          "caseForms": [
+            "r",
+            "R"
+          ],
+          "letterName": "er",
+          "soundRoles": [
+            "ʁ",
+            "r",
+            "ɐ"
+          ],
+          "linkedIpa": [
+            "u0281",
+            "u0072",
+            "u0250"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Regen",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0073",
+          "letter": "s",
+          "caseForms": [
+            "s",
+            "S"
+          ],
+          "letterName": "es",
+          "soundRoles": [
+            "z",
+            "s",
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u007a",
+            "u0073",
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Sonne",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0074",
+          "letter": "t",
+          "caseForms": [
+            "t",
+            "T"
+          ],
+          "letterName": "te",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Tag",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0075",
+          "letter": "u",
+          "caseForms": [
+            "u",
+            "U"
+          ],
+          "letterName": "u",
+          "soundRoles": [
+            "u",
+            "ʊ"
+          ],
+          "linkedIpa": [
+            "u0075",
+            "u028a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Uhr",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0076",
+          "letter": "v",
+          "caseForms": [
+            "v",
+            "V"
+          ],
+          "letterName": "fau",
+          "soundRoles": [
+            "f",
+            "v"
+          ],
+          "linkedIpa": [
+            "u0066",
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Vogel",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0077",
+          "letter": "w",
+          "caseForms": [
+            "w",
+            "W"
+          ],
+          "letterName": "we",
+          "soundRoles": [
+            "v"
+          ],
+          "linkedIpa": [
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Wasser",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0078",
+          "letter": "x",
+          "caseForms": [
+            "x",
+            "X"
+          ],
+          "letterName": "iks",
+          "soundRoles": [
+            "k",
+            "s"
+          ],
+          "linkedIpa": [
+            "u006b",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Taxi",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-0079",
+          "letter": "y",
+          "caseForms": [
+            "y",
+            "Y"
+          ],
+          "letterName": "Ypsilon",
+          "soundRoles": [
+            "y",
+            "ʏ"
+          ],
+          "linkedIpa": [
+            "u0079",
+            "u028f"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Yoga",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-007a",
+          "letter": "z",
+          "caseForms": [
+            "z",
+            "Z"
+          ],
+          "letterName": "zet",
+          "soundRoles": [
+            "t",
+            "s"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Zeit",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-00e4",
+          "letter": "ä",
+          "caseForms": [
+            "ä",
+            "Ä"
+          ],
+          "letterName": "ä",
+          "soundRoles": [
+            "ɛ"
+          ],
+          "linkedIpa": [
+            "u025b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Äpfel",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-00f6",
+          "letter": "ö",
+          "caseForms": [
+            "ö",
+            "Ö"
+          ],
+          "letterName": "ö",
+          "soundRoles": [
+            "ø",
+            "œ"
+          ],
+          "linkedIpa": [
+            "u00f8",
+            "u0153"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Öl",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-00fc",
+          "letter": "ü",
+          "caseForms": [
+            "ü",
+            "Ü"
+          ],
+          "letterName": "ü",
+          "soundRoles": [
+            "y",
+            "ʏ"
+          ],
+          "linkedIpa": [
+            "u0079",
+            "u028f"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Übung",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "de-DE-00df",
+          "letter": "ß",
+          "caseForms": [
+            "ß",
+            "ẞ"
+          ],
+          "letterName": "Eszett",
+          "soundRoles": [
+            "s"
+          ],
+          "linkedIpa": [
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "Straße",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        }
+      ]
+    },
+    {
+      "id": "tr",
+      "entries": [
+        {
+          "id": "tr-0061",
+          "letter": "a",
+          "caseForms": [
+            "a",
+            "A"
+          ],
+          "letterName": "a",
+          "soundRoles": [
+            "a"
+          ],
+          "linkedIpa": [
+            "u0061"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "armut",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0062",
+          "letter": "b",
+          "caseForms": [
+            "b",
+            "B"
+          ],
+          "letterName": "be",
+          "soundRoles": [
+            "b"
+          ],
+          "linkedIpa": [
+            "u0062"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "balık",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0063",
+          "letter": "c",
+          "caseForms": [
+            "c",
+            "C"
+          ],
+          "letterName": "ce",
+          "soundRoles": [
+            "d",
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ceviz",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-00e7",
+          "letter": "ç",
+          "caseForms": [
+            "ç",
+            "Ç"
+          ],
+          "letterName": "çe",
+          "soundRoles": [
+            "t",
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "çiçek",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0064",
+          "letter": "d",
+          "caseForms": [
+            "d",
+            "D"
+          ],
+          "letterName": "de",
+          "soundRoles": [
+            "d"
+          ],
+          "linkedIpa": [
+            "u0064"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "dağ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0065",
+          "letter": "e",
+          "caseForms": [
+            "e",
+            "E"
+          ],
+          "letterName": "e",
+          "soundRoles": [
+            "e",
+            "ɛ",
+            "æ"
+          ],
+          "linkedIpa": [
+            "u0065",
+            "u025b",
+            "u00e6"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "elma",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0066",
+          "letter": "f",
+          "caseForms": [
+            "f",
+            "F"
+          ],
+          "letterName": "fe",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "fil",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0067",
+          "letter": "g",
+          "caseForms": [
+            "g",
+            "G"
+          ],
+          "letterName": "ge",
+          "soundRoles": [
+            "ɡ",
+            "ɟ"
+          ],
+          "linkedIpa": [
+            "u0261",
+            "u025f"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "gül",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-011f",
+          "letter": "ğ",
+          "caseForms": [
+            "ğ",
+            "Ğ"
+          ],
+          "letterName": "yumuşak ge",
+          "soundRoles": [
+            "ː",
+            "j"
+          ],
+          "linkedIpa": [
+            "u02d0",
+            "u006a"
+          ],
+          "contextualNotes": "Contextual letter; no independent sound. Yumuşak ge lengthens the preceding vowel and can surface as a glide between front vowels; it never starts a word.",
+          "exampleWord": "yağmur",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0068",
+          "letter": "h",
+          "caseForms": [
+            "h",
+            "H"
+          ],
+          "letterName": "he",
+          "soundRoles": [
+            "h"
+          ],
+          "linkedIpa": [
+            "u0068"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "horoz",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0131",
+          "letter": "ı",
+          "caseForms": [
+            "ı",
+            "I"
+          ],
+          "letterName": "ı",
+          "soundRoles": [
+            "ɯ"
+          ],
+          "linkedIpa": [
+            "u026f"
+          ],
+          "contextualNotes": "Dotless ı is the close back unrounded vowel; its capital is plain I. Do not confuse with dotted i.",
+          "exampleWord": "ılık",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0069",
+          "letter": "i",
+          "caseForms": [
+            "i",
+            "İ"
+          ],
+          "letterName": "i",
+          "soundRoles": [
+            "i",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u0069",
+            "u026a"
+          ],
+          "contextualNotes": "Dotted i keeps its dot in upper case (İ); its capital is not plain I.",
+          "exampleWord": "inek",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006a",
+          "letter": "j",
+          "caseForms": [
+            "j",
+            "J"
+          ],
+          "letterName": "je",
+          "soundRoles": [
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "jilet",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006b",
+          "letter": "k",
+          "caseForms": [
+            "k",
+            "K"
+          ],
+          "letterName": "ke",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "kedi",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006c",
+          "letter": "l",
+          "caseForms": [
+            "l",
+            "L"
+          ],
+          "letterName": "le",
+          "soundRoles": [
+            "l",
+            "ɫ"
+          ],
+          "linkedIpa": [
+            "u006c",
+            "u026b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "limon",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006d",
+          "letter": "m",
+          "caseForms": [
+            "m",
+            "M"
+          ],
+          "letterName": "me",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "masa",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006e",
+          "letter": "n",
+          "caseForms": [
+            "n",
+            "N"
+          ],
+          "letterName": "ne",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "nar",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-006f",
+          "letter": "o",
+          "caseForms": [
+            "o",
+            "O"
+          ],
+          "letterName": "o",
+          "soundRoles": [
+            "o",
+            "ɔ"
+          ],
+          "linkedIpa": [
+            "u006f",
+            "u0254"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "okul",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-00f6",
+          "letter": "ö",
+          "caseForms": [
+            "ö",
+            "Ö"
+          ],
+          "letterName": "ö",
+          "soundRoles": [
+            "œ",
+            "ø"
+          ],
+          "linkedIpa": [
+            "u0153",
+            "u00f8"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ördek",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0070",
+          "letter": "p",
+          "caseForms": [
+            "p",
+            "P"
+          ],
+          "letterName": "pe",
+          "soundRoles": [
+            "p"
+          ],
+          "linkedIpa": [
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "portakal",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0072",
+          "letter": "r",
+          "caseForms": [
+            "r",
+            "R"
+          ],
+          "letterName": "re",
+          "soundRoles": [
+            "r",
+            "ɾ"
+          ],
+          "linkedIpa": [
+            "u0072",
+            "u027e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "resim",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0073",
+          "letter": "s",
+          "caseForms": [
+            "s",
+            "S"
+          ],
+          "letterName": "se",
+          "soundRoles": [
+            "s"
+          ],
+          "linkedIpa": [
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "su",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-015f",
+          "letter": "ş",
+          "caseForms": [
+            "ş",
+            "Ş"
+          ],
+          "letterName": "şe",
+          "soundRoles": [
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "şeker",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0074",
+          "letter": "t",
+          "caseForms": [
+            "t",
+            "T"
+          ],
+          "letterName": "te",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "tavuk",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0075",
+          "letter": "u",
+          "caseForms": [
+            "u",
+            "U"
+          ],
+          "letterName": "u",
+          "soundRoles": [
+            "u",
+            "ʊ"
+          ],
+          "linkedIpa": [
+            "u0075",
+            "u028a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "uçak",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-00fc",
+          "letter": "ü",
+          "caseForms": [
+            "ü",
+            "Ü"
+          ],
+          "letterName": "ü",
+          "soundRoles": [
+            "y",
+            "ø"
+          ],
+          "linkedIpa": [
+            "u0079",
+            "u00f8"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "üzüm",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0076",
+          "letter": "v",
+          "caseForms": [
+            "v",
+            "V"
+          ],
+          "letterName": "ve",
+          "soundRoles": [
+            "v"
+          ],
+          "linkedIpa": [
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "vazo",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-0079",
+          "letter": "y",
+          "caseForms": [
+            "y",
+            "Y"
+          ],
+          "letterName": "ye",
+          "soundRoles": [
+            "j"
+          ],
+          "linkedIpa": [
+            "u006a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "yıldız",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "tr-007a",
+          "letter": "z",
+          "caseForms": [
+            "z",
+            "Z"
+          ],
+          "letterName": "ze",
+          "soundRoles": [
+            "z"
+          ],
+          "linkedIpa": [
+            "u007a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "zeytin",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        }
+      ]
+    },
+    {
+      "id": "sr-Latn",
+      "entries": [
+        {
+          "id": "sr-Latn-0061",
+          "letter": "a",
+          "caseForms": [
+            "a",
+            "A"
+          ],
+          "letterName": "a",
+          "soundRoles": [
+            "a",
+            "ɐ",
+            "ɑ"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u0250",
+            "u0251"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "avion",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0062",
+          "letter": "b",
+          "caseForms": [
+            "b",
+            "B"
+          ],
+          "letterName": "be",
+          "soundRoles": [
+            "b"
+          ],
+          "linkedIpa": [
+            "u0062"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "banana",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0063",
+          "letter": "c",
+          "caseForms": [
+            "c",
+            "C"
+          ],
+          "letterName": "ce",
+          "soundRoles": [
+            "t",
+            "s"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "cipela",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-010d",
+          "letter": "č",
+          "caseForms": [
+            "č",
+            "Č"
+          ],
+          "letterName": "če",
+          "soundRoles": [
+            "t",
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "čaj",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0107",
+          "letter": "ć",
+          "caseForms": [
+            "ć",
+            "Ć"
+          ],
+          "letterName": "će",
+          "soundRoles": [
+            "t",
+            "ɕ"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0255"
+          ],
+          "contextualNotes": "ć (c with acute) is the voiceless alveolo-palatal affricate, softer than č. Its Cyrillic counterpart is ћ.",
+          "exampleWord": "ćevap",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0064",
+          "letter": "d",
+          "caseForms": [
+            "d",
+            "D"
+          ],
+          "letterName": "de",
+          "soundRoles": [
+            "d"
+          ],
+          "linkedIpa": [
+            "u0064"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "dan",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0064-017e",
+          "letter": "dž",
+          "caseForms": [
+            "dž",
+            "Dž",
+            "DŽ"
+          ],
+          "letterName": "dže",
+          "soundRoles": [
+            "d",
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0292"
+          ],
+          "contextualNotes": "Digraph: one letter of the alphabet written with two characters (title case and upper case forms shown). It is a single sound, not the two letters in sequence.",
+          "exampleWord": "džep",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0111",
+          "letter": "đ",
+          "caseForms": [
+            "đ",
+            "Đ"
+          ],
+          "letterName": "đe",
+          "soundRoles": [
+            "d",
+            "ʑ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0291"
+          ],
+          "contextualNotes": "đ (d with stroke) is the voiced alveolo-palatal affricate, softer than dž. Its Cyrillic counterpart is ђ.",
+          "exampleWord": "đak",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0065",
+          "letter": "e",
+          "caseForms": [
+            "e",
+            "E"
+          ],
+          "letterName": "e",
+          "soundRoles": [
+            "ɛ"
+          ],
+          "linkedIpa": [
+            "u025b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ekran",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0066",
+          "letter": "f",
+          "caseForms": [
+            "f",
+            "F"
+          ],
+          "letterName": "ef",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "film",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0067",
+          "letter": "g",
+          "caseForms": [
+            "g",
+            "G"
+          ],
+          "letterName": "ge",
+          "soundRoles": [
+            "ɡ"
+          ],
+          "linkedIpa": [
+            "u0261"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "grad",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0068",
+          "letter": "h",
+          "caseForms": [
+            "h",
+            "H"
+          ],
+          "letterName": "ha",
+          "soundRoles": [
+            "x"
+          ],
+          "linkedIpa": [
+            "u0078"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "hleb",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0069",
+          "letter": "i",
+          "caseForms": [
+            "i",
+            "I"
+          ],
+          "letterName": "i",
+          "soundRoles": [
+            "i",
+            "ɪ"
+          ],
+          "linkedIpa": [
+            "u0069",
+            "u026a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "igla",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006a",
+          "letter": "j",
+          "caseForms": [
+            "j",
+            "J"
+          ],
+          "letterName": "je",
+          "soundRoles": [
+            "j"
+          ],
+          "linkedIpa": [
+            "u006a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "jabuka",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006b",
+          "letter": "k",
+          "caseForms": [
+            "k",
+            "K"
+          ],
+          "letterName": "ka",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "kuća",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006c",
+          "letter": "l",
+          "caseForms": [
+            "l",
+            "L"
+          ],
+          "letterName": "el",
+          "soundRoles": [
+            "l"
+          ],
+          "linkedIpa": [
+            "u006c"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "lav",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006c-006a",
+          "letter": "lj",
+          "caseForms": [
+            "lj",
+            "Lj",
+            "LJ"
+          ],
+          "letterName": "elj",
+          "soundRoles": [
+            "ʎ"
+          ],
+          "linkedIpa": [
+            "u028e"
+          ],
+          "contextualNotes": "Digraph: one letter of the alphabet written with two characters (title case and upper case forms shown). It is a single sound, not the two letters in sequence.",
+          "exampleWord": "ljubav",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006d",
+          "letter": "m",
+          "caseForms": [
+            "m",
+            "M"
+          ],
+          "letterName": "em",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "more",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006e",
+          "letter": "n",
+          "caseForms": [
+            "n",
+            "N"
+          ],
+          "letterName": "en",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "nos",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006e-006a",
+          "letter": "nj",
+          "caseForms": [
+            "nj",
+            "Nj",
+            "NJ"
+          ],
+          "letterName": "enj",
+          "soundRoles": [
+            "ɲ"
+          ],
+          "linkedIpa": [
+            "u0272"
+          ],
+          "contextualNotes": "Digraph: one letter of the alphabet written with two characters (title case and upper case forms shown). It is a single sound, not the two letters in sequence.",
+          "exampleWord": "njiva",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-006f",
+          "letter": "o",
+          "caseForms": [
+            "o",
+            "O"
+          ],
+          "letterName": "o",
+          "soundRoles": [
+            "o"
+          ],
+          "linkedIpa": [
+            "u006f"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "oko",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0070",
+          "letter": "p",
+          "caseForms": [
+            "p",
+            "P"
+          ],
+          "letterName": "pe",
+          "soundRoles": [
+            "p"
+          ],
+          "linkedIpa": [
+            "u0070"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "pas",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0072",
+          "letter": "r",
+          "caseForms": [
+            "r",
+            "R"
+          ],
+          "letterName": "er",
+          "soundRoles": [
+            "r"
+          ],
+          "linkedIpa": [
+            "u0072"
+          ],
+          "contextualNotes": "r can form a syllable between consonants (vrt, prst, Srbija). The engine renders it as plain r without the syllabic mark.",
+          "exampleWord": "riba",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0073",
+          "letter": "s",
+          "caseForms": [
+            "s",
+            "S"
+          ],
+          "letterName": "es",
+          "soundRoles": [
+            "s"
+          ],
+          "linkedIpa": [
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "sunce",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0161",
+          "letter": "š",
+          "caseForms": [
+            "š",
+            "Š"
+          ],
+          "letterName": "eš",
+          "soundRoles": [
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "šuma",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0074",
+          "letter": "t",
+          "caseForms": [
+            "t",
+            "T"
+          ],
+          "letterName": "te",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "tata",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0075",
+          "letter": "u",
+          "caseForms": [
+            "u",
+            "U"
+          ],
+          "letterName": "u",
+          "soundRoles": [
+            "u",
+            "ʊ"
+          ],
+          "linkedIpa": [
+            "u0075",
+            "u028a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "uho",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-0076",
+          "letter": "v",
+          "caseForms": [
+            "v",
+            "V"
+          ],
+          "letterName": "ve",
+          "soundRoles": [
+            "v"
+          ],
+          "linkedIpa": [
+            "u0076"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "voda",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-007a",
+          "letter": "z",
+          "caseForms": [
+            "z",
+            "Z"
+          ],
+          "letterName": "ze",
+          "soundRoles": [
+            "z"
+          ],
+          "linkedIpa": [
+            "u007a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "zima",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "sr-Latn-017e",
+          "letter": "ž",
+          "caseForms": [
+            "ž",
+            "Ž"
+          ],
+          "letterName": "že",
+          "soundRoles": [
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "žaba",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "entries": [
+        {
+          "id": "ar-0627",
+          "letter": "ا",
+          "caseForms": [
+            "ا"
+          ],
+          "letterName": "أَلِف",
+          "soundRoles": [
+            "a",
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u0294"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "بَابٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0628",
+          "letter": "ب",
+          "caseForms": [
+            "ب"
+          ],
+          "letterName": "بَاء",
+          "soundRoles": [
+            "b"
+          ],
+          "linkedIpa": [
+            "u0062"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "بَيْتٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062a",
+          "letter": "ت",
+          "caseForms": [
+            "ت"
+          ],
+          "letterName": "تَاء",
+          "soundRoles": [
+            "t"
+          ],
+          "linkedIpa": [
+            "u0074"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "تُوتٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062b",
+          "letter": "ث",
+          "caseForms": [
+            "ث"
+          ],
+          "letterName": "ثَاء",
+          "soundRoles": [
+            "θ"
+          ],
+          "linkedIpa": [
+            "u03b8"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ثَوْبٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062c",
+          "letter": "ج",
+          "caseForms": [
+            "ج"
+          ],
+          "letterName": "جِيم",
+          "soundRoles": [
+            "d",
+            "ʒ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u0292"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "جَمَلٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062d",
+          "letter": "ح",
+          "caseForms": [
+            "ح"
+          ],
+          "letterName": "حَاء",
+          "soundRoles": [
+            "ħ"
+          ],
+          "linkedIpa": [
+            "u0127"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "حُوتٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062e",
+          "letter": "خ",
+          "caseForms": [
+            "خ"
+          ],
+          "letterName": "خَاء",
+          "soundRoles": [
+            "x"
+          ],
+          "linkedIpa": [
+            "u0078"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "خُبْزٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-062f",
+          "letter": "د",
+          "caseForms": [
+            "د"
+          ],
+          "letterName": "دَال",
+          "soundRoles": [
+            "d"
+          ],
+          "linkedIpa": [
+            "u0064"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "دَارٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0630",
+          "letter": "ذ",
+          "caseForms": [
+            "ذ"
+          ],
+          "letterName": "ذَال",
+          "soundRoles": [
+            "ð"
+          ],
+          "linkedIpa": [
+            "u00f0"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ذَهَبٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0631",
+          "letter": "ر",
+          "caseForms": [
+            "ر"
+          ],
+          "letterName": "رَاء",
+          "soundRoles": [
+            "r"
+          ],
+          "linkedIpa": [
+            "u0072"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "رَجُلٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0632",
+          "letter": "ز",
+          "caseForms": [
+            "ز"
+          ],
+          "letterName": "زَاي",
+          "soundRoles": [
+            "z"
+          ],
+          "linkedIpa": [
+            "u007a"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "زَيْتٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0633",
+          "letter": "س",
+          "caseForms": [
+            "س"
+          ],
+          "letterName": "سِين",
+          "soundRoles": [
+            "s"
+          ],
+          "linkedIpa": [
+            "u0073"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "سَمَكٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0634",
+          "letter": "ش",
+          "caseForms": [
+            "ش"
+          ],
+          "letterName": "شِين",
+          "soundRoles": [
+            "ʃ"
+          ],
+          "linkedIpa": [
+            "u0283"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "شَمْسٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0635",
+          "letter": "ص",
+          "caseForms": [
+            "ص"
+          ],
+          "letterName": "صَاد",
+          "soundRoles": [
+            "s",
+            "ˤ"
+          ],
+          "linkedIpa": [
+            "u0073",
+            "u02e4"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "صَبْرٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0636",
+          "letter": "ض",
+          "caseForms": [
+            "ض"
+          ],
+          "letterName": "ضَاد",
+          "soundRoles": [
+            "d",
+            "ˤ"
+          ],
+          "linkedIpa": [
+            "u0064",
+            "u02e4"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ضَوْءٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0637",
+          "letter": "ط",
+          "caseForms": [
+            "ط"
+          ],
+          "letterName": "طَاء",
+          "soundRoles": [
+            "t",
+            "ˤ"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u02e4"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "طَيْرٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0638",
+          "letter": "ظ",
+          "caseForms": [
+            "ظ"
+          ],
+          "letterName": "ظَاء",
+          "soundRoles": [
+            "ð",
+            "ˤ"
+          ],
+          "linkedIpa": [
+            "u00f0",
+            "u02e4"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "ظِلٌّ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0639",
+          "letter": "ع",
+          "caseForms": [
+            "ع"
+          ],
+          "letterName": "عَيْن",
+          "soundRoles": [
+            "ʕ"
+          ],
+          "linkedIpa": [
+            "u0295"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "عَيْنٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-063a",
+          "letter": "غ",
+          "caseForms": [
+            "غ"
+          ],
+          "letterName": "غَيْن",
+          "soundRoles": [
+            "ɣ"
+          ],
+          "linkedIpa": [
+            "u0263"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "غَيْمٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0641",
+          "letter": "ف",
+          "caseForms": [
+            "ف"
+          ],
+          "letterName": "فَاء",
+          "soundRoles": [
+            "f"
+          ],
+          "linkedIpa": [
+            "u0066"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "فَمٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0642",
+          "letter": "ق",
+          "caseForms": [
+            "ق"
+          ],
+          "letterName": "قَاف",
+          "soundRoles": [
+            "q"
+          ],
+          "linkedIpa": [
+            "u0071"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "قَلَمٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0643",
+          "letter": "ك",
+          "caseForms": [
+            "ك"
+          ],
+          "letterName": "كَاف",
+          "soundRoles": [
+            "k"
+          ],
+          "linkedIpa": [
+            "u006b"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "كِتَابٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0644",
+          "letter": "ل",
+          "caseForms": [
+            "ل"
+          ],
+          "letterName": "لَام",
+          "soundRoles": [
+            "l"
+          ],
+          "linkedIpa": [
+            "u006c"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "لَيْلٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0645",
+          "letter": "م",
+          "caseForms": [
+            "م"
+          ],
+          "letterName": "مِيم",
+          "soundRoles": [
+            "m"
+          ],
+          "linkedIpa": [
+            "u006d"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "مَاءٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0646",
+          "letter": "ن",
+          "caseForms": [
+            "ن"
+          ],
+          "letterName": "نُون",
+          "soundRoles": [
+            "n"
+          ],
+          "linkedIpa": [
+            "u006e"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "نُورٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0647",
+          "letter": "ه",
+          "caseForms": [
+            "ه"
+          ],
+          "letterName": "هَاء",
+          "soundRoles": [
+            "h"
+          ],
+          "linkedIpa": [
+            "u0068"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "هِلَالٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0648",
+          "letter": "و",
+          "caseForms": [
+            "و"
+          ],
+          "letterName": "وَاو",
+          "soundRoles": [
+            "w",
+            "u"
+          ],
+          "linkedIpa": [
+            "u0077",
+            "u0075"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "وَرْدٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-064a",
+          "letter": "ي",
+          "caseForms": [
+            "ي"
+          ],
+          "letterName": "يَاء",
+          "soundRoles": [
+            "j",
+            "i"
+          ],
+          "linkedIpa": [
+            "u006a",
+            "u0069"
+          ],
+          "contextualNotes": "Letter name and word pronunciation differ. These are possible sound roles; context, stress and the language engine determine the output.",
+          "exampleWord": "يَدٌ",
+          "group": "core",
+          "sourceUrl": "https://www.unicode.org/charts/",
+          "sourceRevision": "Unicode character identities; authored contextual notes"
+        },
+        {
+          "id": "ar-0621",
+          "letter": "ء",
+          "caseForms": [
+            "ء"
+          ],
+          "letterName": "hamza",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Glottal stop; written independently or on a carrier.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0623",
+          "letter": "أ",
+          "caseForms": [
+            "أ"
+          ],
+          "letterName": "alif with hamza above",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Carrier for hamza.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0625",
+          "letter": "إ",
+          "caseForms": [
+            "إ"
+          ],
+          "letterName": "alif with hamza below",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Carrier for hamza.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0622",
+          "letter": "آ",
+          "caseForms": [
+            "آ"
+          ],
+          "letterName": "alif with madda",
+          "soundRoles": [
+            "ʔ",
+            "a",
+            "ː"
+          ],
+          "linkedIpa": [
+            "u0294",
+            "u0061",
+            "u02d0"
+          ],
+          "contextualNotes": "Hamza plus long a.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0624",
+          "letter": "ؤ",
+          "caseForms": [
+            "ؤ"
+          ],
+          "letterName": "waw with hamza",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Hamza carrier; not automatically w.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0626",
+          "letter": "ئ",
+          "caseForms": [
+            "ئ"
+          ],
+          "letterName": "ya with hamza",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Hamza carrier; not automatically y.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0629",
+          "letter": "ة",
+          "caseForms": [
+            "ة"
+          ],
+          "letterName": "ta marbuta",
+          "soundRoles": [
+            "t",
+            "h"
+          ],
+          "linkedIpa": [
+            "u0074",
+            "u0068"
+          ],
+          "contextualNotes": "Pronunciation depends on linking and pause.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0649",
+          "letter": "ى",
+          "caseForms": [
+            "ى"
+          ],
+          "letterName": "alif maqsura",
+          "soundRoles": [
+            "a",
+            "ː"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u02d0"
+          ],
+          "contextualNotes": "Final long a.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0671",
+          "letter": "ٱ",
+          "caseForms": [
+            "ٱ"
+          ],
+          "letterName": "alif wasla",
+          "soundRoles": [
+            "ʔ"
+          ],
+          "linkedIpa": [
+            "u0294"
+          ],
+          "contextualNotes": "Initial glottal onset may disappear in connected speech.",
+          "exampleWord": null,
+          "group": "form",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-064e",
+          "letter": "َ",
+          "caseForms": [
+            "َ"
+          ],
+          "letterName": "fatha",
+          "soundRoles": [
+            "a"
+          ],
+          "linkedIpa": [
+            "u0061"
+          ],
+          "contextualNotes": "Short a.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-064f",
+          "letter": "ُ",
+          "caseForms": [
+            "ُ"
+          ],
+          "letterName": "damma",
+          "soundRoles": [
+            "u"
+          ],
+          "linkedIpa": [
+            "u0075"
+          ],
+          "contextualNotes": "Short u.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0650",
+          "letter": "ِ",
+          "caseForms": [
+            "ِ"
+          ],
+          "letterName": "kasra",
+          "soundRoles": [
+            "i"
+          ],
+          "linkedIpa": [
+            "u0069"
+          ],
+          "contextualNotes": "Short i.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-064b",
+          "letter": "ً",
+          "caseForms": [
+            "ً"
+          ],
+          "letterName": "fathatan",
+          "soundRoles": [
+            "a",
+            "n"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u006e"
+          ],
+          "contextualNotes": "Tanwin: a plus n in connected speech.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-064c",
+          "letter": "ٌ",
+          "caseForms": [
+            "ٌ"
+          ],
+          "letterName": "dammatan",
+          "soundRoles": [
+            "u",
+            "n"
+          ],
+          "linkedIpa": [
+            "u0075",
+            "u006e"
+          ],
+          "contextualNotes": "Tanwin: u plus n in connected speech.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-064d",
+          "letter": "ٍ",
+          "caseForms": [
+            "ٍ"
+          ],
+          "letterName": "kasratan",
+          "soundRoles": [
+            "i",
+            "n"
+          ],
+          "linkedIpa": [
+            "u0069",
+            "u006e"
+          ],
+          "contextualNotes": "Tanwin: i plus n in connected speech.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0651",
+          "letter": "ّ",
+          "caseForms": [
+            "ّ"
+          ],
+          "letterName": "shadda",
+          "soundRoles": [
+            "ː"
+          ],
+          "linkedIpa": [
+            "u02d0"
+          ],
+          "contextualNotes": "Doubles the consonant.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0652",
+          "letter": "ْ",
+          "caseForms": [
+            "ْ"
+          ],
+          "letterName": "sukun",
+          "soundRoles": [],
+          "linkedIpa": [],
+          "contextualNotes": "No following short vowel.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        },
+        {
+          "id": "ar-0670",
+          "letter": "ٰ",
+          "caseForms": [
+            "ٰ"
+          ],
+          "letterName": "superscript alif",
+          "soundRoles": [
+            "a",
+            "ː"
+          ],
+          "linkedIpa": [
+            "u0061",
+            "u02d0"
+          ],
+          "contextualNotes": "Long a.",
+          "exampleWord": null,
+          "group": "mark",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U0600.pdf",
+          "sourceRevision": "Arabic Unicode block",
+          "letterNameAudioAvailable": false
+        }
+      ]
+    },
+    {
+      "id": "zh-CN",
+      "entries": [],
+      "policy": "Character lookup, not an alphabet. Uses the eSpeak NG 1.52.0 cmn dictionary and rules. No complete Han coverage is claimed. Polyphonic characters depend on context; unknown characters and language-switch markers remain visible. Measured coverage is in tests/reference-corpus.json."
+    }
+  ],
+  "contentHash": "56cea1584476052ee7ae46f5d7ab01576c05bee20e3fe260d8d772c58ea6e00a"
+}

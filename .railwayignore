@@ -1,0 +1,11 @@
+.git/
+.tools/
+artifacts/
+.playwright-cli/
+**/bin/
+**/obj/
+**/node_modules/
+**/*.tsbuildinfo
+src/SoundMap.App/wwwroot/
+tests/evidence/
+.DS_Store

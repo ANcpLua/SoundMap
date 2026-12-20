@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.2",
+  "sourceUrl": "https://github.com/espeak-ng/espeak-ng/blob/1.52.0/docs/languages.md",
+  "sourceRevision": "2026 issue; IPA chart revised to 2015/2005",
+  "license": "MIT",
+  "entries": [
+    {
+      "id": "english",
+      "rules": [
+        {
+          "input": "a",
+          "outputs": [
+            {
+              "text": "а",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "b",
+          "outputs": [
+            {
+              "text": "б",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "c",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "d",
+          "outputs": [
+            {
+              "text": "д",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "e",
+          "outputs": [
+            {
+              "text": "е",
+              "cost": 0
+            },
+            {
+              "text": "ё",
+              "cost": 1
+            }
+          ]
+        },
+        {
+          "input": "f",
+          "outputs": [
+            {
+              "text": "ф",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "g",
+          "outputs": [
+            {
+              "text": "г",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "h",
+          "outputs": [
+            {
+              "text": "х",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "i",
+          "outputs": [
+            {
+              "text": "и",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "j",
+          "outputs": [
+            {
+              "text": "й",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "k",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "l",
+          "outputs": [
+            {
+              "text": "л",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "m",
+          "outputs": [
+            {
+              "text": "м",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "n",
+          "outputs": [
+            {
+              "text": "н",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "o",
+          "outputs": [
+            {
+              "text": "о",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "p",
+          "outputs": [
+            {
+              "text": "п",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "q",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "r",
+          "outputs": [
+            {
+              "text": "р",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "s",
+          "outputs": [
+            {
+              "text": "с",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "t",
+          "outputs": [
+            {
+              "text": "т",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "u",
+          "outputs": [
+            {
+              "text": "у",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "v",
+          "outputs": [
+            {
+              "text": "в",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "w",
+          "outputs": [
+            {
+              "text": "в",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "x",
+          "outputs": [
+            {
+              "text": "кс",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "y",
+          "outputs": [
+            {
+              "text": "ы",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "z",
+          "outputs": [
+            {
+              "text": "з",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "shch",
+          "outputs": [
+            {
+              "text": "щ",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "sh",
+          "outputs": [
+            {
+              "text": "ш",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ch",
+          "outputs": [
+            {
+              "text": "ч",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "zh",
+          "outputs": [
+            {
+              "text": "ж",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "kh",
+          "outputs": [
+            {
+              "text": "х",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ts",
+          "outputs": [
+            {
+              "text": "ц",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "yo",
+          "outputs": [
+            {
+              "text": "ё",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "yu",
+          "outputs": [
+            {
+              "text": "ю",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ya",
+          "outputs": [
+            {
+              "text": "я",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ye",
+          "outputs": [
+            {
+              "text": "е",
+              "cost": 0
+            },
+            {
+              "text": "ё",
+              "cost": 1
+            }
+          ]
+        },
+        {
+          "input": "'",
+          "outputs": [
+            {
+              "text": "ь",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "\"",
+          "outputs": [
+            {
+              "text": "ъ",
+              "cost": 0
+            }
+          ]
+        }
+      ],
+      "beam": 32,
+      "cap": 8
+    },
+    {
+      "id": "german",
+      "rules": [
+        {
+          "input": "a",
+          "outputs": [
+            {
+              "text": "а",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "b",
+          "outputs": [
+            {
+              "text": "б",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "c",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "d",
+          "outputs": [
+            {
+              "text": "д",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "e",
+          "outputs": [
+            {
+              "text": "е",
+              "cost": 0
+            },
+            {
+              "text": "ё",
+              "cost": 1
+            }
+          ]
+        },
+        {
+          "input": "f",
+          "outputs": [
+            {
+              "text": "ф",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "g",
+          "outputs": [
+            {
+              "text": "г",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "h",
+          "outputs": [
+            {
+              "text": "х",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "i",
+          "outputs": [
+            {
+              "text": "и",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "j",
+          "outputs": [
+            {
+              "text": "й",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "k",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "l",
+          "outputs": [
+            {
+              "text": "л",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "m",
+          "outputs": [
+            {
+              "text": "м",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "n",
+          "outputs": [
+            {
+              "text": "н",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "o",
+          "outputs": [
+            {
+              "text": "о",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "p",
+          "outputs": [
+            {
+              "text": "п",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "q",
+          "outputs": [
+            {
+              "text": "к",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "r",
+          "outputs": [
+            {
+              "text": "р",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "s",
+          "outputs": [
+            {
+              "text": "с",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "t",
+          "outputs": [
+            {
+              "text": "т",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "u",
+          "outputs": [
+            {
+              "text": "у",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "v",
+          "outputs": [
+            {
+              "text": "в",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "w",
+          "outputs": [
+            {
+              "text": "в",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "x",
+          "outputs": [
+            {
+              "text": "кс",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "y",
+          "outputs": [
+            {
+              "text": "ы",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "z",
+          "outputs": [
+            {
+              "text": "ц",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "schtsch",
+          "outputs": [
+            {
+              "text": "щ",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "sch",
+          "outputs": [
+            {
+              "text": "ш",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "tsch",
+          "outputs": [
+            {
+              "text": "ч",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "sh",
+          "outputs": [
+            {
+              "text": "ш",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ch",
+          "outputs": [
+            {
+              "text": "х",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "zh",
+          "outputs": [
+            {
+              "text": "ж",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "jo",
+          "outputs": [
+            {
+              "text": "ё",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ju",
+          "outputs": [
+            {
+              "text": "ю",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "ja",
+          "outputs": [
+            {
+              "text": "я",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "je",
+          "outputs": [
+            {
+              "text": "е",
+              "cost": 0
+            },
+            {
+              "text": "ё",
+              "cost": 1
+            }
+          ]
+        },
+        {
+          "input": "'",
+          "outputs": [
+            {
+              "text": "ь",
+              "cost": 0
+            }
+          ]
+        },
+        {
+          "input": "\"",
+          "outputs": [
+            {
+              "text": "ъ",
+              "cost": 0
+            }
+          ]
+        }
+      ],
+      "beam": 32,
+      "cap": 8
+    }
+  ],
+  "contentHash": "4860924031bd950c06c93ef17c410d52b82c120e12d9ab82d68d85e5d5be02b6"
+}
